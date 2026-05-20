@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+/* Importar la fuente oficial estilo Brawl Stars */
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@600;800&display=swap');
+
+@layer base {
+  body {
+    background-color: #0b0f19;
+    background-image: 
+      radial-gradient(at 50% 0%, rgba(29, 78, 216, 0.15) 0px, transparent 50%),
+      radial-gradient(at 0% 100%, rgba(124, 58, 237, 0.1) 0px, transparent 50%);
+    background-attachment: fixed;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    color: #f8fafc;
+  }
+
+  /* 🔥 SOLO PARA TÍTULOS GIGANTES (Ej: "BRAWL STARS API") */
+  .font-brawl {
+    font-family: 'Lilita One', cursive;
+    letter-spacing: 0.05em;
+    -webkit-text-stroke: 2px #000000;
+    text-shadow: 0px 4px 0px #000000;
+  }
+
+  /* 🌸 NUEVA CLASE: Para textos medianos/subtítulos con borde sutil */
+  .font-brawl-sub {
+    font-family: 'Lilita One', cursive;
+    letter-spacing: 0.03em;
+    -webkit-text-stroke: 1px #000000;
+    text-shadow: 0px 2px 0px #000000;
+  }
+
+  /* 💡 NUEVA CLASE: Para datos pequeños dentro de las tarjetas (Máxima claridad) */
+  .font-brawl-clean {
+    font-family: 'Lilita One', cursive;
+    letter-spacing: 0.02em;
+    -webkit-text-stroke: unset; /* Quita el borde negro que mancha la letra */
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.8); /* Sombra suave trasera para que resalte */
+  }
+}
